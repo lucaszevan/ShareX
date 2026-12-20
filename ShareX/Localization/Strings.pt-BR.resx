@@ -1548,7 +1548,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Barra de ferramentas de ações</value>
   </data>
   <data name="MainMenuBuilder_AddWorkflowsFromHotkeySettings" xml:space="preserve">
-    <value>Adicionar fluxos de trabalho a partir das definições de teclas de atalho...</value>
+    <value>Adicionar fluxos de trabalho a partir das configurações de teclas de atalho...</value>
   </data>
   <data name="MainMenuBuilder_AfterCaptureTasks" xml:space="preserve">
     <value>Tarefas após a captura</value>
@@ -1566,7 +1566,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Aparador de GIFs animados...</value>
   </data>
   <data name="MainMenuBuilder_ApplicationSettings" xml:space="preserve">
-    <value>Definições da aplicação...</value>
+    <value>Configurações do aplicativo...</value>
   </data>
   <data name="MainMenuBuilder_AutoCapture" xml:space="preserve">
     <value>Capturar automaticamente</value>
@@ -1593,13 +1593,13 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Copiar</value>
   </data>
   <data name="MainMenuBuilder_CustomUploaderSettings" xml:space="preserve">
-    <value>Definições do carregador personalizado...</value>
+    <value>Configurações do serviço de upload personalizado...</value>
   </data>
   <data name="MainMenuBuilder_Debug" xml:space="preserve">
     <value>Depuração</value>
   </data>
   <data name="MainMenuBuilder_DestinationSettings" xml:space="preserve">
-    <value>Definições de destino...</value>
+    <value>Configurações de destino...</value>
   </data>
   <data name="MainMenuBuilder_Destinations" xml:space="preserve">
     <value>Destinos</value>
@@ -1644,7 +1644,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Histórico</value>
   </data>
   <data name="MainMenuBuilder_HotkeySettings" xml:space="preserve">
-    <value>Definições de teclas de atalho...</value>
+    <value>Configurações de teclas de atalho...</value>
   </data>
   <data name="MainMenuBuilder_IconConverter" xml:space="preserve">
     <value>Conversor de ícones...</value>
@@ -1758,16 +1758,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Seletor de cores da tela</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecording" xml:space="preserve">
-    <value>Gravação de ecrã...</value>
+    <value>Gravação de tela...</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecordingGif" xml:space="preserve">
-    <value>Gravação de ecrã (GIF)...</value>
+    <value>Gravação de tela (GIF)...</value>
   </data>
   <data name="MainMenuBuilder_ScreenshotDelayJustOnce" xml:space="preserve">
     <value>Apenas uma vez</value>
   </data>
   <data name="MainMenuBuilder_ScreenshotsFolder" xml:space="preserve">
-    <value>Pasta de capturas de ecrã...</value>
+    <value>Pasta de capturas de tela...</value>
   </data>
   <data name="MainMenuBuilder_ScrollingCapture" xml:space="preserve">
     <value>Captura com deslocamento...</value>
@@ -1779,7 +1779,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Mostrar cursor</value>
   </data>
   <data name="MainMenuBuilder_ShowDebugLog" xml:space="preserve">
-    <value>Mostrar registo de depuração...</value>
+    <value>Mostrar log de depuração...</value>
   </data>
   <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
     <value>Mostrar ShareX</value>
@@ -1791,7 +1791,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Configuração de tarefas</value>
   </data>
   <data name="MainMenuBuilder_TestFileUpload" xml:space="preserve">
-    <value>Testar carregamento de ficheiro</value>
+    <value>Testar upload de arquivo</value>
   </data>
   <data name="MainMenuBuilder_TestImageUpload" xml:space="preserve">
     <value>Testar carregamento de imagem</value>
@@ -1800,7 +1800,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Testar carregamento de texto</value>
   </data>
   <data name="MainMenuBuilder_TestUrlSharing" xml:space="preserve">
-    <value>Testar partilha de URL</value>
+    <value>Testar compartilhamento de URL</value>
   </data>
   <data name="MainMenuBuilder_TestUrlShortener" xml:space="preserve">
     <value>Testar encurtador de URL</value>
@@ -1893,16 +1893,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Deseja realmente excluir este item remotamente?</value>
   </data>
   <data name="MainWindow_DeleteSelectedFile" xml:space="preserve">
-    <value>Eliminar ficheiro selecionado...</value>
+    <value>Excluir arquivo selecionado...</value>
   </data>
   <data name="MainWindow_DeleteSelectedItem" xml:space="preserve">
-    <value>Eliminar item selecionado</value>
+    <value>Excluir item selecionado</value>
   </data>
   <data name="MainWindow_DeletionUrl" xml:space="preserve">
     <value>URL de exclusão</value>
   </data>
   <data name="MainWindow_DownloadSelectedUrl" xml:space="preserve">
-    <value>Transferir URL selecionado</value>
+    <value>Baixar URL selecionada</value>
   </data>
   <data name="MainWindow_EditImage" xml:space="preserve">
     <value>Editar imagem</value>
@@ -1917,16 +1917,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Arquivo</value>
   </data>
   <data name="MainWindow_FileName" xml:space="preserve">
-    <value>Nome do ficheiro</value>
+    <value>Nome do arquivo</value>
   </data>
   <data name="MainWindow_FileNameWithExtension" xml:space="preserve">
-    <value>Nome do ficheiro com extensão</value>
+    <value>Nome do arquivo com extensão</value>
   </data>
   <data name="MainWindow_FilePath" xml:space="preserve">
     <value>Local do arquivo</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Os ficheiros largados aqui serão carregados pelo ShareX.</value>
+    <value>Os arquivos soltos aqui serão enviados pelo ShareX.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Pasta</value>
@@ -1935,7 +1935,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Imagem de fórum</value>
   </data>
   <data name="MainWindow_ForumLink" xml:space="preserve">
-    <value>Ligação de fórum</value>
+    <value>Link de fórum</value>
   </data>
   <data name="MainWindow_ForumLinkedImage" xml:space="preserve">
     <value>Imagem ligada de fórum</value>
@@ -1953,7 +1953,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Imagem HTML</value>
   </data>
   <data name="MainWindow_HtmlLink" xml:space="preserve">
-    <value>Ligação HTML</value>
+    <value>Link HTML</value>
   </data>
   <data name="MainWindow_HtmlLinkedImage" xml:space="preserve">
     <value>Imagem HTML ligada</value>
@@ -1968,7 +1968,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Imagem Markdown</value>
   </data>
   <data name="MainWindow_MarkdownLink" xml:space="preserve">
-    <value>Ligação Markdown</value>
+    <value>Link Markdown</value>
   </data>
   <data name="MainWindow_MarkdownLinkedImage" xml:space="preserve">
     <value>Imagem Markdown ligada</value>
@@ -1989,10 +1989,10 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Fixar na tela</value>
   </data>
   <data name="MainWindow_ReleaseToUploadFiles" xml:space="preserve">
-    <value>Largue para carregar ficheiros</value>
+    <value>Solte para enviar arquivos</value>
   </data>
   <data name="MainWindow_ReleaseToUploadText" xml:space="preserve">
-    <value>Largue para carregar texto</value>
+    <value>Solte para enviar texto</value>
   </data>
   <data name="MainWindow_RemoteDeleteFailed" xml:space="preserve">
     <value>Falha ao excluir o item remotamente.</value>
@@ -2016,7 +2016,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Pesquisar com o Google Lens...</value>
   </data>
   <data name="MainWindow_ShareSelectedUrl" xml:space="preserve">
-    <value>Partilhar URL selecionado</value>
+    <value>Compartilhar URL selecionada</value>
   </data>
   <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
     <value>Teclas de atalho do ShareX</value>
@@ -2049,10 +2049,10 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Texto</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>O texto largado aqui será carregado pelo ShareX.</value>
+    <value>O texto solto aqui será enviado pelo ShareX.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
-    <value>Ficheiro de miniatura</value>
+    <value>Arquivo de miniatura</value>
   </data>
   <data name="MainWindow_ThumbnailImage" xml:space="preserve">
     <value>Imagem em miniatura</value>
@@ -2067,7 +2067,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Cortar vídeo...</value>
   </data>
   <data name="MainWindow_UploadSelectedFile" xml:space="preserve">
-    <value>Carregar ficheiro selecionado</value>
+    <value>Enviar arquivo selecionado</value>
   </data>
   <data name="MainWindow_Url" xml:space="preserve">
     <value>URL</value>
@@ -2388,7 +2388,7 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Envio de texto: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_URL_sharing_service___0_" xml:space="preserve">
-    <value>Serviço de compartilhar URL: {0}</value>
+    <value>Serviço de compartilhamento de URL: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_URL_shortener___0_" xml:space="preserve">
     <value>Encurtador de URL: {0}</value>

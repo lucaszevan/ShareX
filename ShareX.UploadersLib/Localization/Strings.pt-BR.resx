@@ -62,7 +62,7 @@
     <value>Anónimo</value>
   </data>
   <data name="AccountType_User" xml:space="preserve">
-    <value>Utilizador</value>
+    <value>Usuário</value>
   </data>
   <data name="AmazonS3StorageClass_INTELLIGENT_TIERING" xml:space="preserve">
     <value>Amazon S3 Intelligent-Tiering</value>
@@ -98,7 +98,7 @@
     <value>Carregador B2: ocorreu um erro desconhecido ao chamar b2_upload_file().</value>
   </data>
   <data name="BackblazeB2_Upload_failed_after_attempts" xml:space="preserve">
-    <value>Falha no carregamento B2: não foi possível carregar o ficheiro após {0} tentativas.</value>
+    <value>Falha no upload B2: não foi possível enviar o arquivo após {0} tentativas.</value>
   </data>
   <data name="BackblazeB2_Upload_failed_with_error" xml:space="preserve">
     <value>Falha no carregamento B2: {0}</value>
@@ -113,7 +113,7 @@
     <value>Empresa — Pessoas da sua empresa</value>
   </data>
   <data name="BoxShareAccessLevel_Open" xml:space="preserve">
-    <value>Público — Pessoas com a ligação</value>
+    <value>Público — Pessoas com o link</value>
   </data>
   <data name="BrowserProtocol_file" xml:space="preserve">
     <value>file://</value>
@@ -206,7 +206,7 @@
     <value>Formato de pedido não suportado: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_ShareX_Destination_settings" xml:space="preserve">
-    <value>ShareX - Definições de destinos</value>
+    <value>ShareX - Configurações de destinos</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>Chave de API:</value>
@@ -263,7 +263,7 @@
     <value>Estado do navegador:</value>
   </data>
   <data name="DestinationSettings_Category_File_uploaders" xml:space="preserve">
-    <value>Carregadores de ficheiros</value>
+    <value>Serviços de upload de arquivos</value>
   </data>
   <data name="DestinationSettings_Category_Image_uploaders" xml:space="preserve">
     <value>Carregadores de imagens</value>
@@ -311,7 +311,7 @@
     <value>Editar {0}</value>
   </data>
   <data name="DestinationSettings_Email_or_username" xml:space="preserve">
-    <value>E-mail / nome de utilizador:</value>
+    <value>E-mail / nome de usuário:</value>
   </data>
   <data name="DestinationSettings_Enter_credentials_to_retrieve_API_key" xml:space="preserve">
     <value>Introduza as credenciais da conta para obter a chave da API</value>
@@ -332,7 +332,7 @@
     <value>Chave de API</value>
   </data>
   <data name="DestinationSettings_Field_API_Username" xml:space="preserve">
-    <value>Nome de utilizador da API</value>
+    <value>Nome de usuário da API</value>
   </data>
   <data name="DestinationSettings_Field_Acc_Info_Email" xml:space="preserve">
     <value>E-mail das informações da conta</value>
@@ -356,19 +356,19 @@
     <value>Tipo de conta</value>
   </data>
   <data name="DestinationSettings_Field_Append_File_Name_To_URL" xml:space="preserve">
-    <value>Anexar nome do ficheiro ao URL</value>
+    <value>Anexar nome do arquivo à URL</value>
   </data>
   <data name="DestinationSettings_Field_Application_Key" xml:space="preserve">
-    <value>Chave da aplicação</value>
+    <value>Chave do aplicativo</value>
   </data>
   <data name="DestinationSettings_Field_Application_Key_Id" xml:space="preserve">
-    <value>ID da chave da aplicação</value>
+    <value>ID da chave do aplicativo</value>
   </data>
   <data name="DestinationSettings_Field_Auth_Token" xml:space="preserve">
     <value>Token de autenticação</value>
   </data>
   <data name="DestinationSettings_Field_Auto_Create_Shareable_Link" xml:space="preserve">
-    <value>Criar automaticamente ligação partilhável</value>
+    <value>Criar automaticamente link compartilhável</value>
   </data>
   <data name="DestinationSettings_Field_Auto_Expire" xml:space="preserve">
     <value>Expiração automática</value>
@@ -386,7 +386,7 @@
     <value>Nome do bucket</value>
   </data>
   <data name="DestinationSettings_Field_Burn_After_Reading" xml:space="preserve">
-    <value>Eliminar após leitura</value>
+    <value>Excluir após a leitura</value>
   </data>
   <data name="DestinationSettings_Field_Cache_Control" xml:space="preserve">
     <value>Controlo de cache</value>
@@ -404,13 +404,13 @@
     <value>Tipo de conteúdo</value>
   </data>
   <data name="DestinationSettings_Field_Create_Share" xml:space="preserve">
-    <value>Criar partilha</value>
+    <value>Criar compartilhamento</value>
   </data>
   <data name="DestinationSettings_Field_Create_Shareable_URL" xml:space="preserve">
-    <value>Criar URL partilhável</value>
+    <value>Criar URL compartilhável</value>
   </data>
   <data name="DestinationSettings_Field_Create_Shareable_URL_Raw" xml:space="preserve">
-    <value>Criar URL partilhável em bruto</value>
+    <value>Criar URL compartilhável bruta</value>
   </data>
   <data name="DestinationSettings_Field_Custom_Domain" xml:space="preserve">
     <value>Domínio personalizado</value>
@@ -428,7 +428,7 @@
     <value>Descrição</value>
   </data>
   <data name="DestinationSettings_Field_Direct_Link" xml:space="preserve">
-    <value>Ligação direta</value>
+    <value>Link direto</value>
   </data>
   <data name="DestinationSettings_Field_Direct_URL" xml:space="preserve">
     <value>URL direto</value>
@@ -437,7 +437,7 @@
     <value>Domínio</value>
   </data>
   <data name="DestinationSettings_Field_Dynamic_Link_Domain" xml:space="preserve">
-    <value>Domínio da ligação dinâmica</value>
+    <value>Domínio do link dinâmico</value>
   </data>
   <data name="DestinationSettings_Field_Email" xml:space="preserve">
     <value>Email</value>
@@ -446,7 +446,7 @@
     <value>Encriptar texto colado</value>
   </data>
   <data name="DestinationSettings_Field_Encrypted_Library_Password" xml:space="preserve">
-    <value>Palavra-passe da biblioteca encriptada</value>
+    <value>Senha da biblioteca criptografada</value>
   </data>
   <data name="DestinationSettings_Field_Endpoint" xml:space="preserve">
     <value>Endpoint</value>
@@ -530,7 +530,7 @@
     <value>Senha:</value>
   </data>
   <data name="DestinationSettings_Field_Paste_Password" xml:space="preserve">
-    <value>Palavra-passe do texto colado</value>
+    <value>Senha do texto colado</value>
   </data>
   <data name="DestinationSettings_Field_Path" xml:space="preserve">
     <value>Caminho</value>
@@ -581,7 +581,7 @@
     <value>Unidade selecionada</value>
   </data>
   <data name="DestinationSettings_Field_Selected_File" xml:space="preserve">
-    <value>Ficheiro selecionado</value>
+    <value>Arquivo selecionado</value>
   </data>
   <data name="DestinationSettings_Field_Selected_Image" xml:space="preserve">
     <value>Imagem selecionada</value>
@@ -593,19 +593,19 @@
     <value>Definir ACL pública</value>
   </data>
   <data name="DestinationSettings_Field_Settings" xml:space="preserve">
-    <value>Definições</value>
+    <value>Configurações</value>
   </data>
   <data name="DestinationSettings_Field_Share" xml:space="preserve">
-    <value>Partilhar</value>
+    <value>Compartilhar</value>
   </data>
   <data name="DestinationSettings_Field_Share_Access_Level" xml:space="preserve">
-    <value>Nível de acesso da partilha</value>
+    <value>Nível de acesso do compartilhamento</value>
   </data>
   <data name="DestinationSettings_Field_Share_Days_To_Expire" xml:space="preserve">
-    <value>Dias até a partilha expirar</value>
+    <value>Dias até o compartilhamento expirar</value>
   </data>
   <data name="DestinationSettings_Field_Share_Password" xml:space="preserve">
-    <value>Palavra-passe da partilha</value>
+    <value>Senha do compartilhamento</value>
   </data>
   <data name="DestinationSettings_Field_Show_Dialog" xml:space="preserve">
     <value>Mostrar diálogo</value>
@@ -686,13 +686,13 @@
     <value>Utilizar URL personalizado</value>
   </data>
   <data name="DestinationSettings_Field_Use_Direct_Link" xml:space="preserve">
-    <value>Utilizar ligação direta</value>
+    <value>Usar link direto</value>
   </data>
   <data name="DestinationSettings_Field_Use_Direct_URL" xml:space="preserve">
     <value>Utilizar URL direto</value>
   </data>
   <data name="DestinationSettings_Field_Use_File_Extension" xml:space="preserve">
-    <value>Utilizar extensão do ficheiro</value>
+    <value>Usar extensão do arquivo</value>
   </data>
   <data name="DestinationSettings_Field_Use_Folder" xml:space="preserve">
     <value>Utilizar pasta</value>
@@ -701,7 +701,7 @@
     <value>Utilizar GIFV</value>
   </data>
   <data name="DestinationSettings_Field_Use_Long_Link" xml:space="preserve">
-    <value>Utilizar ligação longa</value>
+    <value>Usar link longo</value>
   </data>
   <data name="DestinationSettings_Field_Use_Multipart_Upload" xml:space="preserve">
     <value>Usar upload multipartes</value>
@@ -710,16 +710,16 @@
     <value>Utilizar estilo de caminho</value>
   </data>
   <data name="DestinationSettings_Field_Use_Preview_Links" xml:space="preserve">
-    <value>Utilizar ligações de pré-visualização</value>
+    <value>Usar links de pré-visualização</value>
   </data>
   <data name="DestinationSettings_Field_Use_Shortened_Link" xml:space="preserve">
-    <value>Utilizar ligação encurtada</value>
+    <value>Usar link encurtado</value>
   </data>
   <data name="DestinationSettings_Field_User_API_Key" xml:space="preserve">
-    <value>Chave da API do utilizador</value>
+    <value>Chave da API do usuário</value>
   </data>
   <data name="DestinationSettings_Field_User_Key" xml:space="preserve">
-    <value>Chave do utilizador</value>
+    <value>Chave do usuário</value>
   </data>
   <data name="DestinationSettings_Field_Username" xml:space="preserve">
     <value>Nome de usuário:</value>
@@ -740,7 +740,7 @@
     <value>{0} pasta</value>
   </data>
   <data name="DestinationSettings_Get_user_key" xml:space="preserve">
-    <value>Obter chave do utilizador</value>
+    <value>Obter chave do usuário</value>
   </data>
   <data name="DestinationSettings_Log_in" xml:space="preserve">
     <value>Iniciar sessão</value>
@@ -782,7 +782,7 @@
     <value>Pasta compartilhada</value>
   </data>
   <data name="DestinationSettings_Password" xml:space="preserve">
-    <value>Palavra-passe:</value>
+    <value>Senha:</value>
   </data>
   <data name="DestinationSettings_Public_profile" xml:space="preserve">
     <value>Perfil público</value>
@@ -824,7 +824,7 @@
     <value>Conta {0}</value>
   </data>
   <data name="DestinationSettings_Settings" xml:space="preserve">
-    <value>Definições</value>
+    <value>Configurações</value>
   </data>
   <data name="DestinationSettings_Status" xml:space="preserve">
     <value>Estado:</value>
@@ -1046,10 +1046,10 @@
     <value>Miniatura ligada como HTML</value>
   </data>
   <data name="LinkFormatEnum_LocalFilePath" xml:space="preserve">
-    <value>Caminho do ficheiro local</value>
+    <value>Caminho do arquivo local</value>
   </data>
   <data name="LinkFormatEnum_LocalFilePathUri" xml:space="preserve">
-    <value>Caminho do ficheiro local como URI</value>
+    <value>Caminho do arquivo local como URI</value>
   </data>
   <data name="LinkFormatEnum_ShortenedURL" xml:space="preserve">
     <value>URL encurtado</value>
@@ -1067,7 +1067,7 @@
     <value>Miniatura ligada para wiki</value>
   </data>
   <data name="MediaFire_Could_not_upload_file" xml:space="preserve">
-    <value>Não foi possível carregar o ficheiro: {0}</value>
+    <value>Não foi possível enviar o arquivo: {0}</value>
   </data>
   <data name="MediaFire_Invalid_response" xml:space="preserve">
     <value>Resposta inválida</value>
@@ -1082,7 +1082,7 @@
     <value>ShareX - Autorização</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
-    <value>A aguardar que a autorização seja concluída no navegador...</value>
+    <value>Aguardando a conclusão da autorização no navegador...</value>
   </data>
   <data name="OAuthListener_Authorization_completed_successfully" xml:space="preserve">
     <value>Autorização concluída com êxito.</value>
@@ -1106,7 +1106,7 @@
     <value>O tempo de expiração automática do ownCloud é inválido.</value>
   </data>
   <data name="OwnCloud_Credentials_are_empty" xml:space="preserve">
-    <value>O nome de utilizador ou a palavra-passe do ownCloud está vazio.</value>
+    <value>O nome de usuário ou a senha do ownCloud está vazio.</value>
   </data>
   <data name="OwnCloud_Error_details" xml:space="preserve">
     <value>Estado: {0}
@@ -1204,7 +1204,7 @@ Mensagem: {2}</value>
     <value>Erro de soma de verificação.</value>
   </data>
   <data name="Puush_Connection_error" xml:space="preserve">
-    <value>Erro de ligação.</value>
+    <value>Erro de conexão.</value>
   </data>
   <data name="Puush_Insufficient_account_storage" xml:space="preserve">
     <value>A conta não tem espaço de armazenamento suficiente.</value>
@@ -1213,7 +1213,7 @@ Mensagem: {2}</value>
     <value>Copiar URL</value>
   </data>
   <data name="ResponseWindow_Copy_deletion_URL" xml:space="preserve">
-    <value>Copiar URL de eliminação</value>
+    <value>Copiar URL de exclusão</value>
   </data>
   <data name="ResponseWindow_Copy_response" xml:space="preserve">
     <value>Copiar resposta</value>
@@ -1448,7 +1448,7 @@ Texto: {2}</value>
     <value>Encurtador de URLs customizado</value>
   </data>
   <data name="UrlShortenerType_FirebaseDynamicLinks" xml:space="preserve">
-    <value>Ligações dinâmicas do Firebase</value>
+    <value>Links dinâmicos do Firebase</value>
   </data>
   <data name="UrlShortenerType_ISGD" xml:space="preserve">
     <value>is.gd</value>
@@ -1520,6 +1520,6 @@ Texto: {2}</value>
     <value>Carregamento rejeitado: {0}</value>
   </data>
   <data name="Yourls_Credentials_missing" xml:space="preserve">
-    <value>Falta a assinatura ou o nome de utilizador/palavra-passe.</value>
+    <value>Falta a assinatura ou o nome de usuário/senha.</value>
   </data>
 </root>

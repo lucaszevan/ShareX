@@ -814,7 +814,7 @@ A área de transferência não contém uma imagem.</value>
     <value>Filtro mediano</value>
   </data>
   <data name="EffectBrowserPanel_Effect_minecraft_grass" xml:space="preserve">
-    <value>Relva do Minecraft</value>
+    <value>Grama do Minecraft</value>
   </data>
   <data name="EffectBrowserPanel_Effect_miniature" xml:space="preserve">
     <value>Miniatura</value>
